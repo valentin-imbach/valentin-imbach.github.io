@@ -77,10 +77,9 @@ In 2017 already, my team and I were awarded for **Best Swiss Team Achievement** 
 In both 2018 and 2019, I was given the award for **Best Swiss Interdisciplinary Achievement** by the association
 Swiss Science Olympiads. 
 
-
 <figure>
     <img src="assets/images/bronze.jpg">
-    <figcaption>Figure 1: Almost Gold</figcaption>
+    <figcaption>Figure 2: Almost Gold</figcaption>
 </figure>
 
 I also participated in some other science Olympiads, including

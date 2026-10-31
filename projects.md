@@ -14,7 +14,52 @@ number: 3.1
 - FENgin
 - void
 - mäths
-- APL project euler
+- APL project Euler
+
+As is quite common in my generation, I discovered programming through video games at around age 10,
+most notably using **Redstone** in *Minecraft*.
+Another gateway drug was programming *LEGO Mindstorms* Robots using their visual language **NXT**.
+I soon after taught myself how to write my own interactive pages using **javascript**.
+Being very friendly for beginners, **Python** was not hard to pick up for prototyping ideas.
+At age 14, I stumbled into the competitive programming scene, where I exclusively used **c++**.
+Game development became a passion of mine when I discovered **processing**,
+a visual programming environment built on top of **Java**.
+At school I was forced to learn **Visual Basic**, don't ask me why.
+At this time I also dabbled in Apple development, writing some simple apps using **swift** and **Objective-C**.
+A student of logic at the time, I learnt about functional programming by writing a chess engine in **Haskell**.
+One of my favourite languages is **APL**, which I got familiar with by solving many problems from *Project Euler*.
+Getting more interested in programming language design, I played around with **Lisp**.
+I learned about systems languages by programming another chess engine in **Rust**.
+During my undergrad, I used **MATLAB** for computational projects.
+In ??, I taught myself **Julia** as part of a summer internship at the Cambridge University Press.
+I contributed to the world of esoteric programming languages the language I coined **Lorry**.
+In recent years I have been getting into optimising my coding workflow. I now use **Lua** for my NeoVim configuration
+and various shell languages including **bash** and **fish**.
+
+I have wondered into the lands of compiler design where I studied **c** and **Assembly**.
+I have formalised several theorems in **Lean**.
+
+## Setup
+
+### Text Editor
+- XCode
+- Sublime
+- NVim
+- Atom
+
+### Browser
+- Safari
+- Chrome
+- Arc
+- QTBrowser
+
+### Other
+- Split Keyboard + Colemak DH
+- Window management with yabai
+- Kitty + Fish
+- GitHub
+- 
+
 
 ## Maths
 
@@ -28,4 +73,4 @@ number: 3.1
 - Music
 - Chess
 - Lego
-
+- Short Stories

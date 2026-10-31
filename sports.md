@@ -45,6 +45,11 @@ for a number of different clubs and teams.
 	- Captaincy in 2020, 2021 and 2022
 	- Gold at Indoor Cuppers 2021
 
+<figure>
+    <img src="assets/images/layout.jpg">
+    <figcaption>Figure 2: Hat fell off...</figcaption>
+</figure>
+
 I am a certified ultimate coach by the Swiss ultimate association and
 have coached several mixed and open teams across all levels.
 To further popularise the sport, I have led numerous workshops at schools,
@@ -53,6 +58,14 @@ as well as outreach events for organisations including
 - fit4future
 - Panathlon Family Games Lausanne
 - Stiftung für Junge Auslandschweizer
+
+<figure>
+    <div class = "split">
+        <img src="assets/images/sky.jpg">
+        <img src="assets/images/sky2.jpg">
+    </div>
+    <figcaption>Figure 3: Is it a Disc? It it a Hat?</figcaption>
+</figure>
 
 On occasion, I have appeared as a guest commentator on [ulty.tv](https://www.ulti.tv/) alongside Stefan Rappazzo:
 - Swiss Mixed Nationals 2026 – 9th place game: [AIR vs FAB X](https://www.youtube.com/watch?v=ywPi9GbJaoY)

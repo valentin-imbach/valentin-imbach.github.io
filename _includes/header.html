@@ -1,10 +1,16 @@
 <nav>
-    <a href = "/" >Home</a>
+    <!-- <a href = "/" >Home</a> -->
     {% for item in site.data.navigation %}
       {% if item.header != "Appendix" %}
-        {% for entry in item.entries %}
-          <a href = "{{ entry.link }}" {% if page.url == entry.link %} class = "current" {% endif %}>{{ entry.title }}</a>
-        {% endfor %}
+        <div class = "group">
+            <p>{{ item.header }}</p>
+            <div class = "links">
+                {% for entry in item.entries %}
+                  <a href = "{{ entry.link }}" {% if page.url == entry.link %}
+                      class = "current" {% endif %}>{{ entry.title }}</a>
+                {% endfor %}
+            </div>
+        </div>
       {% endif %}
     {% endfor %}
 </nav>
