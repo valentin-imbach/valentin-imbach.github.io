@@ -29,15 +29,22 @@ At this time I also dabbled in Apple development, writing some simple apps using
 A student of logic at the time, I learnt about functional programming by writing a chess engine in **Haskell**.
 One of my favourite languages is **APL**, which I got familiar with by solving many problems from *Project Euler*.
 Getting more interested in programming language design, I played around with **Lisp**.
-I learned about systems languages by programming another chess engine in **Rust**.
+
 During my undergrad, I used **MATLAB** for computational projects.
 In ??, I taught myself **Julia** as part of a summer internship at the Cambridge University Press.
-I contributed to the world of esoteric programming languages the language I coined **Lorry**.
+I contributed to the world of esoteric programming languages by creating a language I call [**Lorry**](https://esolangs.org/wiki/Lorry).
 In recent years I have been getting into optimising my coding workflow. I now use **Lua** for my NeoVim configuration
 and various shell languages including **bash** and **fish**.
 
 I have wondered into the lands of compiler design where I studied **c** and **Assembly**.
 I have formalised several theorems in **Lean**.
+I have taken an interest in the modern systems languages, writing a chess engine in **Rust**.
+I also investigated the languages **Zig** and **Odin**, but am mainly awaiting the release of **jai**.
+
+
+Since my early days of programming I have been very interested in the development and design of video games.
+I share many opinions with [Jonathan Blow](https://en.wikipedia.org/wiki/Jonathan_Blow) and deeply appreciate his works.
+
 
 ## Setup
 

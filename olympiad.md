@@ -22,6 +22,9 @@ organise and implement training camps, and lead the best students to internation
 One of my main contributions is the creation of [original problems](/portfolio.html).
 I have also authored some problems for international competitions, including MEMO, OFM, and IMO.
 
+In 2030, the IMO will come to Switzerland, hosted by EPFL in Lausanne.
+I am one of the main organisers of this event, and preparations are already going strong.
+
 <figure>
     <img src="assets/images/memo.jpg">
     <figcaption>Figure 1: Leading the Swiss Team to glory at MEMO 2024</figcaption>
@@ -48,8 +51,9 @@ I've been involved at many international mathematics competitions and plan to at
 
 **\*** remote participation
 
-I have also been involved in many international training events, giving lectures to IMO delegations from Switzerland,
-Liechtenstein, Austria, Germany, Slovenia, Costa Rica and Kenya.
+I have also been involved in many international training events, giving many lectures to IMO delegations from Switzerland,
+Liechtenstein, Austria, Germany, Slovenia, Costa Rica, and Kenya.
+I am part of the African Olympiad training program [Rising Stars](https://africanolympiadfoundation.com/rising-stars).
 
 ### Awards
 
@@ -89,6 +93,5 @@ the [International Olympiad in Informatics](https://ioinformatics.org/) (IOI).
 - **Bronze Medal** at the Swiss Philosophy Olympiad 2019
 - **Participation** (31%) at IOI 2018 in Japan
 - **Silver Medal** at the Swiss Olympiad in Informatics 2018
-
 
 
