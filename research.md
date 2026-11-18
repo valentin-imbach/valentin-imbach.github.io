@@ -71,12 +71,26 @@ High School Graduation Project\
 **In a nutshell:** *It is surprisingly useful to use randomness in the proofs of
 statements that are entirely deterministic.*
 
+### Teaching
+
+I was a teaching assistant for the following courses at EPFL:
+- CS-524 Computational Complexity, fall 2026
+- CS-524 Computational Complexity, fall 2025
+- CS-251 Theory of Computation, spring 2025
+
+I have supervised the following students:
+- William Lauga, Summer Internship, 2026
+- Alice Foffa, Semester Project, 2026
+- Fedor Mitirev, Semester Project, 2026
+- Colin Smyth, Semester Project, 2025
+
 ### Other Research Interests
 
 - Reverse mathematics & new foundations
 - Model theory & non-standard analysis
 - Large cardinal axioms & incompleteness
 - Computer formalisation & automated theorem proving
+- Tiling problems
 
 I am also loosely affiliated with a research effort led by Timothy Gowers
 on [Human Oriented Automated Theorem Proving](https://wtgowers.github.io/human-style-atp/)
