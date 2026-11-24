@@ -94,4 +94,3 @@ the [International Olympiad in Informatics](https://ioinformatics.org/) (IOI).
 - **Participation** (31%) at IOI 2018 in Japan
 - **Silver Medal** at the Swiss Olympiad in Informatics 2018
 
-

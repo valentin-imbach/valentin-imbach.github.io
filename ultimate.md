@@ -1,10 +1,9 @@
 ---
 layout: page
-title: Sports
+title: Ultimate
 number: 3.1
 ---
 
-### Ultimate
 At the beginning of my undergrad I discovered the sport of Ultimate, a dynamic team sport played with a flying disc
 (commonly known as a Frisbee). Being a non-contact sport, it maximising the technical and tactical aspects
 and allows for play with mixed-gendered teams. Over the years I have participated in many [competitions](/tournaments.html),
@@ -33,7 +32,7 @@ for a number of different clubs and teams.
         - Bronze at Swiss Beach Nationals 2023
 - 2021 - 2023: Cambridge Ultimate [*CUlt*](https://www.camdisc.org/)
 - 2020 - 2023: Cambridge University Ultimate Club [*Strange Blue*](https://www.strangeblue.org/)
-	- Open Team (Captaincy 2023)
+    - Open Team (Captaincy 2023)
         - Silver at UK University Outdoor Nationals 2023 (2nd division)
         - Gold at UK University Outdoor Nationals 2022 (3rd division)
         - Gold at UK University Indoor Regionals 2022
@@ -50,11 +49,7 @@ I am a certified ultimate coach by the [Swiss Ultimate Association](https://ulti
 have coached many mixed and open teams across all levels.
 To further popularise the sport, I have led numerous workshops at schools,
 as well as outreach events for organisations including
-- GORILLA Schweiz
-- fit4future
-- Panathlon Family Games Lausanne
-- Stiftung für Junge Auslandschweizer
-- La Ville de Lausanne
+*GORILLA*, *fit4future*, *Panathlon Family Games*, and *Stiftung für Junge Auslandschweizer*.
 
 <figure>
     <div class = "split">

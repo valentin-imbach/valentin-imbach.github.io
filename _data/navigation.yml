@@ -6,16 +6,16 @@
       link: /education.html
 - header: Outreach
   entries:
-    - title: My Mission
-      link: /mission.html
+    # - title: My Mission
+    #   link: /mission.html
     - title: Olympiad
       link: /olympiad.html
 - header: Hobbies
   entries:
-    - title: Sports
-      link: /sports.html
-    - title: Projects
-      link: /projects.html
+    - title: Ultimate
+      link: /ultimate.html
+    # - title: Projects
+    #   link: /projects.html
 - header: Appendix
   entries:
     - title: Resume
