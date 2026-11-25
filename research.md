@@ -1,12 +1,12 @@
 ---
 layout: page
 title: Research
-number: 1.2
+number: 1.1
 ---
 
 I am part of [Theory Lab 5](https://theory.epfl.ch) at [EDIC](https://www.epfl.ch/schools/ic/),
 the computer science department of [EPFL](https://www.epfl.ch/en/),
-where I am a doctoral candidate under [Mika Göös](https://ic-people.epfl.ch/~goos).
+where I am a doctoral candidate supervised by [Mika Göös](https://ic-people.epfl.ch/~goos).
 Our group works on concrete complexity theory, where we ask the following types of questions:
 
 - **Query Complexity:** *How many questions does one need to ask to determine ... ?*

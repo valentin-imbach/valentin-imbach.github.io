@@ -1,7 +1,7 @@
 ---
 layout: page
 title: Education
-number: 1.1
+number: 1.2
 ---
 
 I grew up in Zürich, Switzerland, and discovered my affinity for mathematics while participating
