@@ -30,14 +30,15 @@ I am one of the main organisers of this event, and preparations are already goin
     <figcaption>Figure 1: Leading the Swiss Team to glory at MEMO 2024</figcaption>
 </figure>
 
-### Roles at International Olympiads
+### Roles at International Olympiad
 I've been involved at many international mathematics competitions and plan to attend many more.
+- **Coordinator** at EGMO 2027 in Croatia
 - **Problem Selection Committee and Coordinator** at MEMO 2026 in Slovenia
 - **Coordinator\*** at the Olympiade Francophone de Mathématiques 2026
 - **Team Leader Liechtenstein** at the IMO 2025 in Australia
 - **Coordinator\*** at the Pan African Mathematics Olympiad 2024
 - **Team Leader Switzerland** at MEMO 2024 in Hungary
-- **Coordinator** at IMO 2024 in England
+- **Coordinator** at IMO 2024 in the United Kingdom
 - **Team Leader Liechtenstein** at the IMO 2023 in Japan
 - **Coordinator** at the European Girls' Mathematical Olympiad 2023 in Slovenia
 - **Coordinator** at MEMO 2022 in Switzerland
@@ -93,4 +94,3 @@ the [International Olympiad in Informatics](https://ioinformatics.org/) (IOI).
 - **Bronze Medal** at the Swiss Philosophy Olympiad 2019
 - **Participation** (31%) at IOI 2018 in Japan
 - **Silver Medal** at the Swiss Olympiad in Informatics 2018
-
