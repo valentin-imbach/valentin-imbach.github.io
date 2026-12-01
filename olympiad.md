@@ -22,8 +22,8 @@ organise and implement training camps, and lead the best students to internation
 One of my main contributions is the creation of [original problems](/portfolio.html).
 I have also authored some problems for international competitions, including MEMO, OFM, and IMO.
 
-In 2030, the IMO will come to Switzerland, hosted by EPFL in Lausanne.
-I am one of the main organisers of this event, and preparations are already going strong.
+In 2030, the IMO will come to Switzerland, hosted by EPFL in the city of Lausanne.
+I am one of the main organisers of the event, and preparations are already ongoing.
 
 <figure>
     <img src="assets/images/memo.jpg">
@@ -32,7 +32,7 @@ I am one of the main organisers of this event, and preparations are already goin
 
 ### Roles at International Olympiad
 I've been involved at many international mathematics competitions and plan to attend many more.
-- **Coordinator** at EGMO 2027 in Croatia
+- **Coordinator** at the European Girls' Mathematical Olympiad 2027 in Croatia
 - **Problem Selection Committee and Coordinator** at MEMO 2026 in Slovenia
 - **Coordinator\*** at the Olympiade Francophone de Mathématiques 2026
 - **Team Leader Liechtenstein** at the IMO 2025 in Australia
