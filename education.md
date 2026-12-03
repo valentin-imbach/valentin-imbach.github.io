@@ -12,7 +12,7 @@ the [ETH Youth Academy](https://educ.ethz.ch/lernzentren/mint-lernzentrum/ETH_Yo
 and the [PROMYS Europe](https://promys-europe.org/) summer school in Oxford,
 which was one of the main reasons I went on to study in the UK.
 
-### Undergrad
+<!-- ### Undergrad -->
 
 I received my bachelor's (**BA**) and master's (**MMath**) degrees in 2023 after completing
 the full [Mathematical Tripos](https://en.wikipedia.org/wiki/Mathematical_Tripos) at Trinity College
@@ -30,6 +30,8 @@ formal language results to words of transfinite length under
 
 In spring 2026, I was conferred an honorary Master's of Arts (**MA**) degree,
 as is custom after undergraduate studies at the University of Cambridge.
+
+I am currently pursuing my **PhD** at EPFL.
 
 <!-- I held the positions of **Membership Secretary** (2020), **President** (2021), and **Constable** (2022) -->
 <!-- at the [Trinity Mathematical Society](https://tms.soc.srcf.net/), the oldest subject society in England. -->

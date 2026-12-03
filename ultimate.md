@@ -4,7 +4,7 @@ title: Ultimate
 number: 3.1
 ---
 
-At the beginning of my undergrad I discovered the sport of Ultimate, a dynamic team sport played with a flying disc
+At the beginning of my undergrad I discovered the sport of *ultimate*, a dynamic team sport played with a flying disc
 (commonly known as a Frisbee). Being a non-contact sport, it maximising the technical and tactical aspects
 and allows for play with mixed-gendered teams. Over the years I have participated in many [competitions](/tournaments.html),
 for a number of different clubs and teams.

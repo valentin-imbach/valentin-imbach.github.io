@@ -36,6 +36,7 @@ This are some works of fiction that I particularly enjoy.
 - The Perks of Being a Wallflower (2012)
 - Django Unchained (2012)
 - A Star Is Born (2018)
+- Catch Me If You Can (2002)
 - Arrival (2016)
 - Whiplash (2014)
 - Good Will Hunting (1997)
