@@ -50,6 +50,7 @@ This are some works of fiction that I particularly enjoy.
 - The Truman Show (1998)
 - About Time (2013)
 - Forrest Gump (1994)
+- Hacksaw Ridge (2016)
 
 ## TV Shows
 - Blackadder
