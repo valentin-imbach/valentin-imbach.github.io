@@ -9,14 +9,14 @@ and I recognise the immense impact teachers can have on an individual and cultur
 I've previously worked in a primary school,
 I do lots of extracurricular teaching for high school [maths competitions](../olympiad),
 and I teach and supervise students as part of my PhD position at EPFL.
-Moreover, I'm very active [ultimate](../ultimate) coach.
-
-I'm the recipient of the **IC School 2026 Excellent Teaching Assistant Award**.
+Moreover, I'm an active [ultimate](../ultimate) coach.
 
 I was a teaching assistant for the following courses at EPFL:
 - CS-524 Computational Complexity, fall 2026
 - CS-524 Computational Complexity, fall 2025
 - CS-251 Theory of Computation, spring 2025
+
+I'm the recipient of the **2026 IC School Excellent Teaching Assistant Award**.
 
 I have supervised the following students:
 - William Lauga, Summer Internship, 2026
