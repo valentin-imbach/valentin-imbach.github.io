@@ -23,7 +23,7 @@ I have pledged to no use large language models in any core research capacity.
 
 ### Publications
 
-- **Algebraic Complexity Approach to Sign-Rank** (ITCS 2026)\
+- **Algebraic Complexity Approach to Sign-Rank** (ITCS 2027)\
 with Mika Göös, Kaave Hosseini, and Anastasia Sofronova
 ([ECCC](https://eccc.weizmann.ac.il/report/2026/193/))\
 \

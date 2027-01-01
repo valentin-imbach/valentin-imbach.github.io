@@ -16,3 +16,7 @@ and pseudo-applications involving hundreds of watermelons overshadow enjoyment a
 
 I am on a mission to change that.
 
+## Things that are wrong
+- ETCS points measure time invested
+- No one likes their subject
+    - UNIGE stats
